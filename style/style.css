@@ -876,6 +876,35 @@ html[data-theme="dark"] .sponsors {
     color: var(--sp-hover)
 }
 
+.sp img {
+    height: 26px;
+    width: auto;
+    max-width: 112px;
+    object-fit: contain;
+    flex: none;
+    opacity: .55;
+    filter: brightness(0);
+    transform: translateZ(0);
+    transition: opacity .3s;
+}
+
+html[data-theme="dark"] .sp img {
+    filter: brightness(0) invert(1);
+}
+
+.sp img.sp__badge {
+    height: 28px;
+    filter: grayscale(1) contrast(1.15);
+}
+
+html[data-theme="dark"] .sp img.sp__badge {
+    filter: grayscale(1) brightness(1.35) contrast(1.1);
+}
+
+.sp:hover img {
+    opacity: 1;
+}
+
 .sp-sep {
     flex: none;
     font-size: .42rem;
