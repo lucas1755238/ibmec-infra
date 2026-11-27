@@ -159,13 +159,8 @@
   <i class="deco d-hruler" aria-hidden="true"></i>
   <i class="deco d-cross" aria-hidden="true"></i>
   <div class="container">
-    <header class="sh reveal"><span class="sh__n">III</span><div><p class="kicker">Nossa equipe</p><h2>Quem conduz <em>a liga.</em></h2></div></header>
+    <header class="sh reveal"><span class="sh__n">III</span><div><p class="kicker">Liderança</p><h2>Quem conduz <em>a liga.</em></h2></div></header>
     <div class="tabs reveal" id="filters" role="tablist" aria-label="Filtrar equipe">
-      <button class="tab is-active" data-filter="all">Todos</button>
-      <button class="tab" data-filter="Diretoria">Diretoria</button>
-      <button class="tab" data-filter="Portfólio">Portfólio</button>
-      <button class="tab" data-filter="Conselho">Conselho</button>
-      <button class="tab" data-filter="Membros">Membros</button>
     </div>
     <div class="members" id="members"></div>
   </div>
@@ -201,10 +196,10 @@
     <header class="sh reveal"><span class="sh__n">VI</span><div><p class="kicker">Processo seletivo</p><h2>Como entrar <em>na liga.</em></h2></div></header>
     <p class="lead-p reveal">A seleção é transparente e ocorre, preferencialmente, uma vez por semestre. Critérios, etapas, cronograma, responsáveis e forma de recurso são divulgados antes do início das avaliações.</p>
     <ol class="timeline">
-      <li class="reveal"><span class="timeline__n">1</span><h3>Edital</h3><p>Divulgação prévia dos critérios, das etapas, do cronograma e da forma de recurso.</p></li>
-      <li class="reveal"><span class="timeline__n">2</span><h3>Avaliação</h3><p>Etapas conduzidas por avaliadores imparciais, que declaram impedimentos. Sem discriminação de qualquer natureza.</p></li>
-      <li class="reveal"><span class="timeline__n">3</span><h3>Formação</h3><p>Ingresso como membro em formação e cumprimento da trilha de formação do semestre.</p></li>
-      <li class="reveal"><span class="timeline__n">4</span><h3>Efetivação</h3><p>Decisão da Diretoria Executiva ao final do semestre, com devolutiva individual e registro.</p></li>
+      <li class="reveal"><span class="timeline__n">1</span><h3>Edital</h3><p>Divulgação prévia das regras, das etapas, do cronograma e dos critérios de avaliação do processo.</p></li>
+      <li class="reveal"><span class="timeline__n">2</span><h3>Avaliação On-line</h3><p>Prova objetiva focada em conceitos de matemática básica.</p></li>
+      <li class="reveal"><span class="timeline__n">3</span><h3>Avaliação Presencial</h3><p>Etapa dissertativa feita no campus voltada à resolução de problemas de macroeconomia e análise de dados.</p></li>
+      <li class="reveal"><span class="timeline__n">4</span><h3>Entrevista com a diretoria</h3><p>Decisão da Diretoria Executiva ao final do semestre, com devolutiva individual e registro.</p></li>
     </ol>
     <div class="cta reveal">
       <div class="cta__txt"><h3>Próxima seleção: <em>edital em breve.</em></h3><p>Deixe seu e-mail e avisaremos quando o edital for divulgado.</p></div>
@@ -367,24 +362,13 @@ document.querySelectorAll(".faq details").forEach(detail => {
    quadrada, ex.: fotos/nome.jpg). Sem foto ou com arquivo ausente, o card mostra as iniciais. */
 const MEMBERS = [
   { name: "Felipe Molero",            role: "Presidente e Fundador", ini: "FM", area: "Diretoria",
-    desc: "Coordena a Diretoria Executiva e assegura a execução das decisões colegiadas.",
     linkedin: "https://www.linkedin.com/in/felipe-molero-1ba150222/", photo: "https://media.licdn.com/dms/image/v2/D4E03AQGucCVs8iJg0Q/profile-displayphoto-crop_800_800/B4EZ_eg_mcJYAI-/0/1786144619588?e=1797465600&v=beta&t=x_Rso7OeOIleHHYl0fqteWbPKHrr74BD7rVtjQSGLfE" },
   { name: "Igor Repetti",             role: "Diretor Fundador",      ini: "IR", area: "Diretoria",
-    desc: "Integra a Diretoria Executiva, instância deliberativa e soberana da liga.",
     linkedin: "https://www.linkedin.com/in/igor-repetti-3b857b300/", photo: "https://media.licdn.com/dms/image/v2/D4D03AQE-Zdxh0aMIfg/profile-displayphoto-crop_800_800/B4DaA_hKh.GYAI-/0/1787772054459?e=1797465600&v=beta&t=SmdXM9avl078Z7zr8cRxj_zohVL-Ve6w6-ygL0ljBpg" },
   { name: "Gianluca Ruzene Selleiro", role: "Diretor Fundador",      ini: "GS", area: "Diretoria",
-    desc: "Integra a Diretoria Executiva e lidera as frentes que lhe forem atribuídas.",
     linkedin: "https://www.linkedin.com/in/gianluca-ruzene-selleiro-a01a97248/", photo: "https://media.licdn.com/dms/image/v2/D4D03AQExOR4kKsi3oA/profile-displayphoto-crop_800_800/B4DaA_aBcsGkAI-/0/1787770182231?e=1797465600&v=beta&t=HrVsTOl4P_Ag36Sb9yeRXDxlHy8XZ1WzkP8uG6EToGg" },
-  { name: "Gestor de Portfólio",      role: "Função técnica",        ini: "GP", area: "Portfólio",
-    desc: "Responsável pela metodologia, documentação e risco do portfólio exclusivamente simulado." },
-  { name: "Conselho Consultivo",      role: "3 a 7 integrantes",     ini: "CC", area: "Conselho",
-    desc: "Docentes, alumni e profissionais que aconselham a liga, sem voto nem poder de veto." },
-  { name: "Membros efetivos",         role: "Categoria",             ini: "ME", area: "Membros",
-    desc: "Estudantes aprovados no ciclo de formação, que propõem iniciativas e executam projetos." },
-  { name: "Membros em formação",      role: "Categoria",             ini: "MF", area: "Membros",
-    desc: "Estudantes admitidos no ciclo de ingresso, em trilha de formação até a efetivação." },
-  { name: "Alumni",                   role: "Categoria",             ini: "AL", area: "Membros",
-    desc: "Ex-membros que mantêm o vínculo de comunidade, sem competência deliberativa." }
+  { name: "Thiago Saez",              role: "Diretor Fundador",      ini: "TS", area: "Diretoria",
+    linkedin: "https://www.linkedin.com/in/thiago-saez-5988a4288/", photo: "https://media.licdn.com/dms/image/v2/D4D03AQFouAVJqW-ZgA/profile-displayphoto-crop_800_800/B4DaHRRvYDIcAI-/0/1794512451809?e=1797465600&v=beta&t=hYeif20weFu8keaLo2USM90rQWC5iFBKdkTuRPJxQDk" },
 ];
 
 // Datas e locais são exemplos: substitua pela agenda real da liga.
@@ -775,7 +759,6 @@ membersEl.innerHTML = MEMBERS.map((m, i) => `
     <div class="avatar"><span aria-hidden="true">${esc(m.ini)}</span>${m.photo ? `<img src="${esc(encodeURI(m.photo))}" alt="Foto de ${esc(m.name)}" width="96" height="96" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}</div>
     <h3>${esc(m.name)}</h3>
     <span class="member__role">${esc(m.role)}</span>
-    <p class="member__course">${esc(m.desc)}</p>
     <div class="member__foot">
       <span class="member__area">${esc(m.area)}</span>
       ${m.linkedin ? `<a class="in-btn" href="${esc(m.linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="Perfil de ${esc(m.name)} no LinkedIn (abre em nova aba)"><svg width="12" height="12" aria-hidden="true"><use href="#sp-linkedin"/></svg>LinkedIn</a>` : ""}

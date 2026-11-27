@@ -1525,7 +1525,7 @@ html[data-theme="dark"] .section--selection {
 
 .member__role {
     display: block;
-    margin: 8px 0 14px;
+    margin: 8px 0 8px;
     font-size: .7rem;
     font-weight: 600;
     letter-spacing: .18em;
